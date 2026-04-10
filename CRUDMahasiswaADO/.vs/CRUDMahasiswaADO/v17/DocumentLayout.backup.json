@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PABD\\CRUDMahasiswaADO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F84A75B8-9326-4179-9A4D-3D53AC246FB1}|CRUDMahasiswaADO\\CRUDMahasiswaADO.csproj|d:\\pabd\\crudmahasiswaado\\crudmahasiswaado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84A75B8-9326-4179-9A4D-3D53AC246FB1}|CRUDMahasiswaADO\\CRUDMahasiswaADO.csproj|solutionrelative:crudmahasiswaado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84A75B8-9326-4179-9A4D-3D53AC246FB1}|CRUDMahasiswaADO\\CRUDMahasiswaADO.csproj|D:\\PABD\\CRUDMahasiswaADO\\crudmahasiswaado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F84A75B8-9326-4179-9A4D-3D53AC246FB1}|CRUDMahasiswaADO\\CRUDMahasiswaADO.csproj|solutionrelative:crudmahasiswaado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\PABD\\CRUDMahasiswaADO\\CRUDMahasiswaADO\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUDMahasiswaADO\\Form1.cs",
+              "ToolTip": "D:\\PABD\\CRUDMahasiswaADO\\CRUDMahasiswaADO\\Form1.cs",
+              "RelativeToolTip": "CRUDMahasiswaADO\\Form1.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwIgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:49:30.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\PABD\\CRUDMahasiswaADO\\CRUDMahasiswaADO\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUDMahasiswaADO\\Form1.cs",
+              "ToolTip": "D:\\PABD\\CRUDMahasiswaADO\\CRUDMahasiswaADO\\Form1.cs [Design]",
+              "RelativeToolTip": "CRUDMahasiswaADO\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:44:31.336Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
